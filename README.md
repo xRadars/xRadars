@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @xRadars
 - 👀 I’m interested in: being a retard
 - 🌱 I’m currently learning: nothing im a skid
-- 💞️ I’m looking to collaborate on: a pasted fn cheat exit scam
-- 📫 How to reach me: @xradars on discord
+- 💞️ I’m looking to collaborate on: nothing
+- 📫 How to reach me: discord.gg/claritymoe
 
 <!---
 xRadars/xRadars is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
